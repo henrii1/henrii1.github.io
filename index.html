@@ -10,11 +10,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="This website is for Emerald Henry where you'd find up-to-date information about his research work and other activities."
+      content="Emerald Henry — Backend & AI Engineer at Dcentralab. Research interest: graph neural networks over relational databases. Builder of the Branham Model API, Traia multi-agent trading system, and Web3Index AI search."
     />
     <meta
       name="keywords"
-      content="Emerald Henry, Research, ML, Machine Learning, Python, Computer Science"
+      content="Emerald Henry, Graph Neural Networks, GNN, Relational Deep Learning, Relational Databases, Machine Learning, LLM, Multi-Agent Systems, Retrieval, Dcentralab, Branham Model API, Traia, Web3Index"
     />
     <link rel="stylesheet" type="text/css" href="css/style.css" />
     <link rel="preconnect" href="https://fonts.gstatic.com" />
@@ -44,7 +44,7 @@
           </h1>
           <ul class="navbar">
             <li><a href="index.html">About</a></li>
-            <li><a href="index.html">News</a></li>
+            <li><a href="news.html">News</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="volunteering.html">Volunteering</a></li>
             <li><a href="resume.pdf">CV</a></li>
@@ -112,14 +112,38 @@
           </div>
         </div>
         <p>Hi, welcome to my website! :)</p>
+        <h1 class="header-name">Research Interest</h1>
+        <p style="text-align: justify">
+          I work on graph neural networks over relational databases. More than 70% of operational data in finance, healthcare, and enterprise
+          systems lives inside relational schemas, yet extracting predictive insight from it still requires manual SQL and feature engineering.
+          I am working toward systems that learn directly from relational structure — treating tables, foreign keys, and entity relationships
+          as a heterogeneous graph — and expose that signal through natural-language interfaces. Text-to-SQL tools like Databricks Genie are
+          meaningful progress, but they translate queries into lookups rather than learning from the relational structure itself, leaving the
+          predictive signal embedded across tables untouched. Closing that gap is the frontier I am building toward.
+        </p>
         <h1 class="header-name">Experience</h1>
-        <p style="text-align: justify">    
-          I'm a Fullstack AI Engineer. I've honed my skills in tweaking Language Models (LLMs) from platforms 
-          like HuggingFace and OpenAI. Using frameworks such as Langchain, Llama-Index, and Crewai, I optimize LLM applications to 
-          their fullest potential. With a background in both ML research and Data Science, I bring experience in Graph Neural Networks (GNNs) 
-          and have extensively studied graph representation learning. I have implemented most of the related research in code using PyTorch 
-          Geometric (PyG), Python alone, and PyTorch alone.I'm thrilled at the chance to apply my expertise in LLMs and GNNs to elevate the 
-          team's capabilities and achieve meaningful outcomes.
+        <p style="text-align: justify">
+          I'm a Backend &amp; AI Engineer at <a href="https://dcentralab.com" target="_blank"><span style="color: rgb(10, 93, 128)">Dcentralab Ltd</span></a>, an Israel-based Web3 infrastructure company, where I build production multi-agent
+          LLM systems. On <strong>Traia</strong> I redesigned the Modifier and Drafter services from barely functional to production-ready,
+          built the template-generation and agent-to-agent communication systems that enable autonomous multi-agent trading, designed the
+          execution engine that runs on live capital, and published the traia-iatp Inter-Agent Transfer Protocol across 111 versioned
+          releases. On <strong>Web3Index</strong> I was primary AI engineer for a production AI search and chat system over 64,000 Web3 and
+          crypto projects — semantic search, multi-turn conversation, and persistent chat history for live users.
+        </p>
+        <p style="text-align: justify">
+          Independently, I designed and built the <strong>Branham Model API</strong>, a production hybrid agentic retrieval system combining
+          BM25 and dense vector search over 207,000 paragraph-aware chunks from 1,203 sermons, with conditional neural reranking, Reciprocal
+          Rank Fusion, and SSE streaming. Deployed at
+          <a href="https://branhamsermons.ai" target="_blank"><span style="color: rgb(10, 93, 128)">branhamsermons.ai</span></a>
+          with zero marketing, it has served 12,960 requests across 59 countries in 30 days.
+        </p>
+        <p style="text-align: justify">
+          On the research side, I implemented GCN, GraphSAGE, GAT, and knowledge graph embedding architectures under the informal guidance of
+          <a href="https://www.cl.cam.ac.uk/~pl219/" target="_blank"><span style="color: rgb(10, 93, 128)">Prof. Pietro Liò</span></a>
+          (University of Cambridge, Computer Science), and completed Stanford's graduate-level Machine Learning with Graphs course. I am
+          co-first author on peer-reviewed work in <em>Energy Reports</em> (Elsevier, 2024) and <em>Localized Energy Transition in the 4th
+          Industrial Revolution</em> (Taylor &amp; Francis, 2024), and co-first author on a Vision Transformers in Medical Imaging review on
+          arXiv (currently ~100 citations). Five SCIE/Scopus-indexed journals have independently invited me as a peer reviewer.
         </p>
       </div>
     </article>
@@ -127,90 +151,50 @@
       <h1 class="header-name">News</h1>
       <ul class="list">
         <li>
-          Multiple Base 
-          <a href="https://github.com/henrii1/Extended-Mircograd-Framework/tree/main/LLMs" target="_blank"
-            ><span style="color: rgb(10, 93, 128)"
-              >LLMs</span
-            ></a
-          >
-        </li><li>
-          Deep Learning and LLMs with
-          <a href="https://github.com/henrii1/C-and-Cpp" target="_blank"
-            ><span style="color: rgb(10, 93, 128)"
-              >C and CUDA</span
-            ></a
-          >
-        </li><li>
-          Extensive project focused on
-          <a href="https://github.com/henrii1/Extended-Mircograd-Framework/tree/main/GNNs" target="_blank"
-            ><span style="color: rgb(10, 93, 128)"
-              >GNNs</span
-            ></a
-            >I implemented numerous research in native PyTorch, as well as using python and PyG.</a
-          >
+          The <strong>Branham Model API</strong> crossed 12,960 requests across 59 countries in 30 days with zero marketing. Live at
+          <a href="https://branhamsermons.ai" target="_blank"><span style="color: rgb(10, 93, 128)">branhamsermons.ai</span></a>. (Apr 2026)
         </li>
         <li>
-          Comprehensive AI Agents
-          <a href="https://github.com/henrii1/Full_Agent_build" target="_blank"
-            ><span style="color: rgb(10, 93, 128)"
-              >Langchain Agent, Trip Crew and Llama-Index RAG</span
-            ></a
-          >,  (Mar
-          2024)
-        </li><li>
-          Therapy RAG Solution
-          <a href="https://github.com/henrii1/RAG_Langchain" target="_blank"
-            ><span style="color: rgb(10, 93, 128)"
-              >Langchain RAG tool</span
-            ></a
-          >,  (Feb
-          2024)
+          Published the traia-iatp Inter-Agent Transfer Protocol — 111 versioned releases powering on-chain settlement between autonomous
+          trading agents at Dcentralab. (2026)
         </li>
         <li>
-          FastAPI-ML microservice using Amazon ECR and ECS
-          <a href="https://github.com/henrii1/ML-FastAPI-Microservice" target="_blank"
-            ><span style="color: rgb(10, 93, 128)"
-              >FastAPI-ML microservice</span
-            ></a
-          >,  (Dec
-          2023)
+          In progress at Stanford University's graduate-level
+          <a href="https://online.stanford.edu/programs/artificial-intelligence-professional-program" target="_blank"><span style="color: rgb(10, 93, 128)">AI Professional Program</span></a>
+          — Machine Learning with Graphs (CS224W), Deep Generative Models, and NLP with Deep Learning. (Sept 2025 – Nov 2026)
         </li>
         <li>
-          I deployed a text summarization app (Plus CLT and API)
-          <a href="https://github.com/henrii1/NLP_Text_summarization_huggingface" target="_blank"
-            ><span style="color: rgb(10, 93, 128)"
-              >BART for text Summarization</span
-            ></a
-          >,  (Dec
-          2023)
+          Awarded the <strong>PTDF National Merit Scholarship</strong> — competitive federal scholarship administered by the Petroleum
+          Technology Development Fund, Nigeria. (2025)
         </li>
         <li>
-          Deployment using Azure container registry and container App
-          <a href="https://github.com/henrii1/ML_Azure_microservice" target="_blank"
-            ><span style="color: rgb(10, 93, 128)"
-              >Azure App</span
-            ></a
-          >,  (Dec
-          2023)
+          Joined <a href="https://dcentralab.com" target="_blank"><span style="color: rgb(10, 93, 128)">Dcentralab Ltd</span></a>
+          (Israel) as <strong>Backend &amp; AI Engineer</strong>, architecting AI systems on Traia and Web3Index. (Feb 2025)
         </li>
         <li>
-          I developed an app for sentiment analysis
-          <a href="https://github.com/henrii1/RoBERTa_App" target="_blank"
-            ><span style="color: rgb(10, 93, 128)"
-              >RoBERTa for sentiment analysis</span
-            ></a
-          >,  (Nov
-          2023)
+          Independent GNN research under the informal guidance of
+          <a href="https://www.cl.cam.ac.uk/~pl219/" target="_blank"><span style="color: rgb(10, 93, 128)">Prof. Pietro Liò</span></a>
+          (University of Cambridge) — implemented GCN, GraphSAGE, GAT, TransE, HGT, RGCN, and generative graph models over MAG, OGB, and
+          FB15k benchmarks. (2024–2025)
         </li>
-       
         <li>
-          I deployed an Image Classification App
-          <a href="https://github.com/henrii1/ViT_Classification_App" target="_blank"
-            ><span style="color: rgb(10, 93, 128)"
-              >ViT based food classification app</span
-            ></a
-          >, (Oct
-          2023)
+          Invited as peer reviewer by five SCIE/Scopus-indexed journals, including <em>KSII Transactions on Internet and Information
+          Systems</em> and Springer's <em>Journal of Imaging Informatics in Medicine</em>. (2024–2025)
+        </li>
+        <li>
+          Published <em>Conditional Monitoring and Fault Detection of Wind Turbines</em> as co-first author in
+          <a href="https://doi.org/10.1016/j.egyr.2024.02.048" target="_blank"><span style="color: rgb(10, 93, 128)">Energy Reports (Elsevier)</span></a>
+          — 28 citations to date. (2024)
+        </li>
+        <li>
+          Published <em>Neural Network-Based Wind Turbine Power Curve Model</em> as co-first author in
+          <a href="https://www.taylorfrancis.com/books/edit/10.4324/9781003461449/localized-energy-transition-4th-industrial-revolution-opeyeolu-laseinde-andrew-eboka" target="_blank"><span style="color: rgb(10, 93, 128)">Localized Energy Transition in the 4th Industrial Revolution</span></a>
+          (Taylor &amp; Francis). (2024)
+        </li>
+        <li>
+          <em>Vision Transformers in Medical Imaging: A Review</em> on
+          <a href="https://arxiv.org/abs/2211.10043" target="_blank"><span style="color: rgb(10, 93, 128)">arXiv</span></a>
+          crossed ~100 citations. (2022 – ongoing)
         </li>
       </ul>
       <div class="read-more-button">

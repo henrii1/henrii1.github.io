@@ -27,7 +27,7 @@
           </h1>
           <ul class="navbar">
             <li><a href="index.html">About</a></li>
-            <li><a href="index.html">News</a></li>
+            <li><a href="news.html">News</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="volunteering.html">Volunteering</a></li>
             <li><a href="resume.pdf">CV</a></li>
@@ -42,21 +42,61 @@
       <h1 class="header-name">Projects</h1>
       <ul class="list">
         <li>
-          <a href="https://github.com/henrii1/Full_Agent_build">
-            <papertitle style="color: #000000">Comprehensive AI Agents</papertitle></a>
-            <p style="text-align: justify">Constructed a robust AI Agent, integrating tools like RAGs, web scraping, and browsing functionalities. Leveraging the Langchain framework, the agent dynamically routes tools based on user queries.</p>
-
-            <p style="text-align: justify">Designed a sophisticated AI master agent capable of orchestrating multiple sub-agents to tackle complex reasoning challenges, employing the Crewai framework.</p>
-              
-              <p style="text-align: justify">Developed a comprehensive RAG application with customized tools for specific retrieval tasks, such as text summarization and fact itemization. Powered by the Llama-Index framework, this application offers versatile functionality.</p>
-              
-              <p style="text-align: justify">Each backend component features a user-friendly interface built with either Chainlit or Streamlit. The project's webpage is crafted using HTML and CSS, allowing users to seamlessly select the backend according to their task requirements.</p>
+          <a href="https://branhamsermons.ai" target="_blank">
+            <papertitle style="color: #000000">Branham Model API — Hybrid Agentic Retrieval</papertitle></a>
+            <p style="text-align: justify">Independent project. A production hybrid retrieval system combining BM25 and dense vector search
+              (FAISS) over 207,000 paragraph-aware chunks from 1,203 sermons, with Reciprocal Rank Fusion, conditional Qwen3 neural reranking,
+              vLLM-served embeddings, LiteLLM-proxied text generation, and SSE streaming. Full-stack delivery: Next.js frontend on Cloudflare,
+              LLM API on Cloud Run.</p>
+            <p style="text-align: justify">Deployed at <a href="https://branhamsermons.ai" target="_blank">branhamsermons.ai</a> with zero
+              marketing. Organic adoption has reached 12,960 requests across 59 countries in 30 days.</p>
         </li>
         <li>
-          <a href="https://github.com/henrii1/RAG_Langchain">
+          <papertitle style="color: #000000">Traia — Multi-Agent Autonomous Trading (Dcentralab)</papertitle>
+            <p style="text-align: justify">Primary architect of the template-generation engine that compiles user-defined natural-language
+              trading strategies into deployable A2A (agent-to-agent) pipelines on Google's A2A protocol. Built the Modifier and Drafter
+              services into production-ready components, designed the execution engine that runs on live capital, and auto-provisions MCP
+              servers and utility agents. Manual agent deployment time dropped from ~40 hours to under 8 hours per configuration (~80%
+              reduction).</p>
+            <p style="text-align: justify">Published and maintained the traia-iatp Inter-Agent Transfer Protocol across 111 versioned
+              releases, plus traia-tools; established CI/CD, release notes, and documentation for both.</p>
+        </li>
+        <li>
+          <papertitle style="color: #000000">Web3Index — Production AI Search &amp; Chat (Dcentralab)</papertitle>
+            <p style="text-align: justify">Primary AI engineer on a feature that had stalled without a production path. Architected the full AI
+              search and chat system over a 64,000-entry Web3/crypto project database: semantic search, project-similarity discovery by
+              user-chosen metrics, multi-turn conversation, persistent chat history, and the production endpoints powering all of it. Mentored
+              two junior engineers and led code reviews across the team.</p>
+        </li>
+        <li>
+          <a href="https://github.com/henrii1/Extended-Mircograd-Framework/tree/main/GNNs" target="_blank">
+            <papertitle style="color: #000000">GNN Research — under guidance of Prof. Pietro Liò (Cambridge)</papertitle></a>
+            <p style="text-align: justify">Independent research programme covering Node2Vec, GCN, GraphSAGE, GAT, TransE, HGT, RGCN, Correct &amp;
+              Smooth, and generative graph models (GraphRNN, GCPN). Applied to MAG, OGB, and FB15k benchmarks spanning node classification,
+              graph classification, link prediction, knowledge-graph traversal, and graph generation. This work is the foundation for my
+              focus on GNNs over relational databases.</p>
+        </li>
+        <li>
+          <a href="https://github.com/henrii1/Extended-Mircograd-Framework/tree/main/LLMs" target="_blank">
+            <papertitle style="color: #000000">LLMs from Scratch — GPT-2 and LLaMA2 variants in PyTorch, C, and CUDA</papertitle></a>
+            <p style="text-align: justify">Built GPT-2 and LLaMA2-variant models from scratch up to 124M parameters. Optimised training with
+              flash attention, mixed precision (TF32/BF16), PyTorch compile, and Distributed Data Parallel across an 8-GPU box — achieving 10x
+              speedup and 40% GPU memory reduction vs. the unoptimised baseline. Also replicated core LLM components in pure C and CUDA to
+              deepen systems-level understanding. Fine-tuning with SFT, DPO, and LoRA yielded up to 25% BLEU improvement.</p>
+        </li>
+        <li>
+          <a href="https://github.com/henrii1/Full_Agent_build" target="_blank">
+            <papertitle style="color: #000000">Comprehensive AI Agents (LangChain, CrewAI, LlamaIndex)</papertitle></a>
+            <p style="text-align: justify">Robust AI agent integrating RAG pipelines, web scraping, and browsing with dynamic tool routing via
+              LangChain. Master agent orchestrating sub-agents through CrewAI for complex reasoning tasks. Custom LlamaIndex RAG application
+              for targeted retrieval — partial-text summarisation, full-document summarisation, and structured fact extraction. Chainlit /
+              Streamlit frontends; HTML/CSS site for backend selection.</p>
+        </li>
+        <li>
+          <a href="https://github.com/henrii1/RAG_Langchain" target="_blank">
             <papertitle style="color: #000000">Therapy RAG tool</papertitle></a>
-            <p style="text-align: justify">I developed a POC RAG solution for a Mental Health startup using Langchain and Streamlit. The
-              solution allows therapists to chat with their therapy session recording, improving their e ciency.</p>
+            <p style="text-align: justify">POC RAG solution for a mental-health startup using LangChain and Streamlit, allowing therapists to
+              chat with their therapy-session recordings.</p>
         </li>
         <li>
           <a href="https://github.com/henrii1/ML-FastAPI-Microservice">
