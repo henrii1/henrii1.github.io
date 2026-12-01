@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Emerald Henry</title>
+    <title>Emerald Henry | Graph ML and Relational Deep Learning</title>
     <meta charset="utf-8" />
     <meta
       name="google-site-verification"
@@ -10,11 +10,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Emerald Henry — Backend & AI Engineer at Dcentralab. Research interest: graph neural networks over relational databases. Builder of the Branham Model API, Traia multi-agent trading system, and Web3Index AI search."
+      content="Emerald Henry, MSc Data Science student at IMT Atlantique researching temporal graph learning and relational deep learning (graph neural networks over relational databases)."
     />
     <meta
       name="keywords"
-      content="Emerald Henry, Graph Neural Networks, GNN, Relational Deep Learning, Relational Databases, Machine Learning, LLM, Multi-Agent Systems, Retrieval, Dcentralab, Branham Model API, Traia, Web3Index"
+      content="Emerald Henry, Graph Neural Networks, GNN, Temporal Graph Networks, Relational Deep Learning, RelBench, Relational Databases, Temporal Interaction Graphs, PyTorch Geometric, Machine Learning, IMT Atlantique"
     />
     <link rel="stylesheet" type="text/css" href="css/style.css" />
     <link rel="preconnect" href="https://fonts.gstatic.com" />
@@ -46,9 +46,9 @@
             <li><a href="index.html">About</a></li>
             <li><a href="news.html">News</a></li>
             <li><a href="projects.html">Projects</a></li>
-            <li><a href="volunteering.html">Volunteering</a></li>
-            <li><a href="resume.pdf">CV</a></li>
             <li><a href="publications.html">Publications</a></li>
+            <li><a href="resume.pdf">CV</a></li>
+            <li><a href="volunteering.html">Volunteering</a></li>
           </ul>
         </div>
       </nav>
@@ -58,6 +58,8 @@
         <div class="page-intro">
           <div class="page-intro-item">
             <strong>Emerald Henry</strong>
+            <br />
+            MSc Data Science student, IMT Atlantique &middot; Temporal graph learning and relational deep learning &middot; Brest, France
             <br />
             <br />
             Email:
@@ -111,140 +113,90 @@
             />
           </div>
         </div>
-        <p>Hi, welcome to my website! :)</p>
         <h1 class="header-name">Research Interest</h1>
         <p style="text-align: justify">
-          I work on graph neural networks over relational databases. More than 70% of operational data in finance, healthcare, and enterprise
-          systems lives inside relational schemas, yet extracting predictive insight from it still requires manual SQL and feature engineering.
-          I am working toward systems that learn directly from relational structure — treating tables, foreign keys, and entity relationships
-          as a heterogeneous graph — and expose that signal through natural-language interfaces. Text-to-SQL tools like Databricks Genie are
-          meaningful progress, but they translate queries into lookups rather than learning from the relational structure itself, leaving the
-          predictive signal embedded across tables untouched. Closing that gap is the frontier I am building toward.
+          I work on machine learning over graphs and relational data. At <a href="https://www.imt-atlantique.fr" target="_blank"><span style="color: rgb(10, 93, 128)">IMT Atlantique</span></a> (Brest), I am a student researcher with
+          Prof. C&eacute;cile Bothorel, co-authoring a survey on embedding dynamic bipartite graphs: user&ndash;item interaction streams
+          such as Wikipedia editor&ndash;article edits, studied through methods like JODIE, TGN, DyGFormer and CoPE.
+        </p>
+        <p style="text-align: justify">
+          Relational databases are the natural next step. A multi-table database is a temporal heterogeneous graph: rows are nodes,
+          foreign keys are edges, and almost every row carries a timestamp. Today, predicting on such data still means hand-written SQL
+          and manual feature engineering. I want models that learn directly from the relational structure, and ultimately relational
+          foundation models that can predict on a new database without task-specific training. I am currently extending temporal
+          interaction-graph methods to relational deep learning benchmarks (RelBench).
         </p>
         <h1 class="header-name">Experience</h1>
         <p style="text-align: justify">
-          I'm a Backend &amp; AI Engineer at <a href="https://dcentralab.com" target="_blank"><span style="color: rgb(10, 93, 128)">Dcentralab Ltd</span></a>, an Israel-based Web3 infrastructure company, where I build production multi-agent
-          LLM systems. On <strong>Traia</strong> I redesigned the Modifier and Drafter services from barely functional to production-ready,
-          built the template-generation and agent-to-agent communication systems that enable autonomous multi-agent trading, designed the
-          execution engine that runs on live capital, and published the traia-iatp Inter-Agent Transfer Protocol across 111 versioned
-          releases. On <strong>Web3Index</strong> I was primary AI engineer for a production AI search and chat system over 64,000 Web3 and
-          crypto projects — semantic search, multi-turn conversation, and persistent chat history for live users.
+          <strong>Currently:</strong> MSc Data Science student at <a href="https://www.imt-atlantique.fr" target="_blank"><span style="color: rgb(10, 93, 128)">IMT Atlantique</span></a> (Sep 2026 &ndash; May 2028) and student researcher in graph
+          machine learning with Prof. C&eacute;cile Bothorel. I proposed the taxonomy for our survey of temporal graph embedding methods,
+          a coupled vs. decoupled split chosen after testing 7 alternative groupings across 19 methods; the survey targets ASONAM 2027.
         </p>
         <p style="text-align: justify">
-          Independently, I designed and built the <strong>Branham Model API</strong>, a production hybrid agentic retrieval system combining
-          BM25 and dense vector search over 207,000 paragraph-aware chunks from 1,203 sermons, with conditional neural reranking, Reciprocal
-          Rank Fusion, and SSE streaming. Deployed at
-          <a href="https://branhamsermons.ai" target="_blank"><span style="color: rgb(10, 93, 128)">branhamsermons.ai</span></a>
-          with zero marketing, it has served 12,960 requests across 59 countries in 30 days.
+          <strong>Graph ML:</strong> independent research guided by <a href="https://www.cl.cam.ac.uk/~pl219/" target="_blank"><span style="color: rgb(10, 93, 128)">Prof. Pietro Li&ograve;</span></a> (University of Cambridge, Apr &ndash; Jul 2024), implementing
+          Node2Vec, GCN, GraphSAGE, GAT and TransE in PyTorch Geometric and reproducing heterogeneous-graph methods (R-GCN, HGT,
+          Correct &amp; Smooth) on OGB MAG and FB15k. I am completing Stanford Online's <a href="https://online.stanford.edu/programs/artificial-intelligence-professional-program" target="_blank"><span style="color: rgb(10, 93, 128)">AI Graduate Professional Program</span></a> (CS236 and CS224N done; CS224W in 2027).
         </p>
         <p style="text-align: justify">
-          On the research side, I implemented GCN, GraphSAGE, GAT, and knowledge graph embedding architectures under the informal guidance of
-          <a href="https://www.cl.cam.ac.uk/~pl219/" target="_blank"><span style="color: rgb(10, 93, 128)">Prof. Pietro Liò</span></a>
-          (University of Cambridge, Computer Science), and completed Stanford's graduate-level Machine Learning with Graphs course. I am
-          co-first author on peer-reviewed work in <em>Energy Reports</em> (Elsevier, 2024) and <em>Localized Energy Transition in the 4th
-          Industrial Revolution</em> (Taylor &amp; Francis, 2024), and co-first author on a Vision Transformers in Medical Imaging review on
-          arXiv (currently ~100 citations). Five SCIE/Scopus-indexed journals have independently invited me as a peer reviewer.
+          <strong>Earlier research:</strong> co-first-author papers on wind-turbine ML with tabular SCADA data in <em>Energy Reports</em>
+          (Elsevier, 2024) and a Taylor &amp; Francis book (2024), and a review, &ldquo;Vision Transformers in Medical Imaging&rdquo;
+          (arXiv, ~100 citations). I have been invited to review for five journals.
+        </p>
+        <p style="text-align: justify">
+          <strong>Industry:</strong> Backend &amp; AI Engineer at <a href="https://dcentralab.com" target="_blank"><span style="color: rgb(10, 93, 128)">Dcentralab</span></a> (Feb 2025 &ndash; Jun 2026), where I built a production AI search
+          and chat system over a 50,000+ project database and a template engine compiling strategies into multi-agent systems (80% less
+          manual setup). Before that: AI Engineer at TechWave and Data Scientist at the <a href="https://www.clintonhealthaccess.org/" target="_blank"><span style="color: rgb(10, 93, 128)">Clinton Health Access Initiative</span></a>, where managing national healthcare
+          relational databases first got me interested in learning directly from databases. Independently, I built the <a href="https://branhamsermons.ai" target="_blank"><span style="color: rgb(10, 93, 128)">Branham Model API</span></a>, a hybrid
+          retrieval system serving 12,960 requests from 59 countries in its first 30 days.
         </p>
       </div>
     </article>
     <div class="container">
       <h1 class="header-name">News</h1>
       <ul class="list">
+        <li>Applying for 2027 research internships in relational foundation models and graph ML. (Dec 2026)</li>
         <li>
-          The <strong>Branham Model API</strong> crossed 12,960 requests across 59 countries in 30 days with zero marketing. Live at
-          <a href="https://branhamsermons.ai" target="_blank"><span style="color: rgb(10, 93, 128)">branhamsermons.ai</span></a>. (Apr 2026)
+          Started the MSc in Data Science at <a href="https://www.imt-atlantique.fr" target="_blank"><span style="color: rgb(10, 93, 128)">IMT Atlantique</span></a>, Brest, and joined Prof. C&eacute;cile Bothorel's group as a student researcher in
+          graph machine learning. (Sep 2026)
         </li>
         <li>
-          Published the traia-iatp Inter-Agent Transfer Protocol — 111 versioned releases powering on-chain settlement between autonomous
-          trading agents at Dcentralab. (2026)
+          Co-authoring <em>Embedding Dynamic Bipartite Graphs: A Survey of Type-Aware Methods for Temporal Interaction Graphs</em>,
+          targeting ASONAM 2027. (Sep 2026)
         </li>
+        <li>Attended the Stanford Graph Learning Workshop 2026 (also 2023 and 2024). (2026)</li>
+        <li>Finished at <a href="https://dcentralab.com" target="_blank"><span style="color: rgb(10, 93, 128)">Dcentralab</span></a> after 17 months as Backend &amp; AI Engineer. (Jun 2026)</li>
+        <li>The <a href="https://branhamsermons.ai" target="_blank"><span style="color: rgb(10, 93, 128)">Branham Model API</span></a> crossed 12,960 requests across 59 countries in 30 days. (Apr 2026)</li>
         <li>
-          In progress at Stanford University's graduate-level
-          <a href="https://online.stanford.edu/programs/artificial-intelligence-professional-program" target="_blank"><span style="color: rgb(10, 93, 128)">AI Professional Program</span></a>
-          — Machine Learning with Graphs (CS224W), Deep Generative Models, and NLP with Deep Learning. (Sept 2025 – Nov 2026)
+          Completed CS236 Deep Generative Models and CS224N NLP with Deep Learning, Stanford Online <a href="https://online.stanford.edu/programs/artificial-intelligence-professional-program" target="_blank"><span style="color: rgb(10, 93, 128)">AI Graduate Professional Program</span></a>
+          (Sep 2025 &ndash; Mar 2027). (Dec 2025)
         </li>
-        <li>
-          Awarded the <strong>PTDF National Merit Scholarship</strong> — competitive federal scholarship administered by the Petroleum
-          Technology Development Fund, Nigeria. (2025)
-        </li>
-        <li>
-          Joined <a href="https://dcentralab.com" target="_blank"><span style="color: rgb(10, 93, 128)">Dcentralab Ltd</span></a>
-          (Israel) as <strong>Backend &amp; AI Engineer</strong>, architecting AI systems on Traia and Web3Index. (Feb 2025)
-        </li>
-        <li>
-          Independent GNN research under the informal guidance of
-          <a href="https://www.cl.cam.ac.uk/~pl219/" target="_blank"><span style="color: rgb(10, 93, 128)">Prof. Pietro Liò</span></a>
-          (University of Cambridge) — implemented GCN, GraphSAGE, GAT, TransE, HGT, RGCN, and generative graph models over MAG, OGB, and
-          FB15k benchmarks. (2024–2025)
-        </li>
-        <li>
-          Invited as peer reviewer by five SCIE/Scopus-indexed journals, including <em>KSII Transactions on Internet and Information
-          Systems</em> and Springer's <em>Journal of Imaging Informatics in Medicine</em>. (2024–2025)
-        </li>
-        <li>
-          Published <em>Conditional Monitoring and Fault Detection of Wind Turbines</em> as co-first author in
-          <a href="https://doi.org/10.1016/j.egyr.2024.02.048" target="_blank"><span style="color: rgb(10, 93, 128)">Energy Reports (Elsevier)</span></a>
-          — 28 citations to date. (2024)
-        </li>
-        <li>
-          Published <em>Neural Network-Based Wind Turbine Power Curve Model</em> as co-first author in
-          <a href="https://www.taylorfrancis.com/books/edit/10.4324/9781003461449/localized-energy-transition-4th-industrial-revolution-opeyeolu-laseinde-andrew-eboka" target="_blank"><span style="color: rgb(10, 93, 128)">Localized Energy Transition in the 4th Industrial Revolution</span></a>
-          (Taylor &amp; Francis). (2024)
-        </li>
-        <li>
-          <em>Vision Transformers in Medical Imaging: A Review</em> on
-          <a href="https://arxiv.org/abs/2211.10043" target="_blank"><span style="color: rgb(10, 93, 128)">arXiv</span></a>
-          crossed ~100 citations. (2022 – ongoing)
-        </li>
+        <li>Awarded the <strong>PTDF National Merit Scholarship</strong>. (2025)</li>
       </ul>
       <div class="read-more-button">
         <a href="news.html">Read More</a>
       </div>
     </div>
 
-
     <div class="container">
       <h1 class="header-name">Extracurriculars</h1>
       <p style="text-align: justify">
-            <a href="https://huggingface.co/spaces/henrii1/FoodClassifier_App" target="_blank"
-              ><span style="color: rgb(10, 93, 128)"
-                >Teaching Data Analytics and Programming:</span
-              ></a
-            > <p style="text-align: justify">I volunteered my time as a facilitator for a 12-week Data Analytics
-            and programming course, including a Machine Learning breakout (Not yet held). 
-            I also create training notebooks for Machine Learning with Python, R, SQL, and MLOps, 
-            and I have already utilized some of them in my classes.</p>
-
-          <p style="text-align: justify">I am interested in contributing to the positive development of the Nigerian society through mentorship
-            in STEM. I believe that the primary factor contributing to negative development among Nigerian youth is 
-            the lack of positive role models in Nigeria and Africa at large.
-          </p> 
-        
+        From Sep 2023 to Feb 2024 I volunteered as a tutor, designing and teaching a data analytics course (R, SQL, BigQuery, Excel) to
+        26 participants at Local Christian Assembly, Lagos. The notebooks and lesson materials are
+        <a href="https://github.com/henrii1/Tutorials__MLOps_ML_Data_Science" target="_blank"><span style="color: rgb(10, 93, 128)">published openly on GitHub</span></a>.
       </p>
-
-          <div class="read-more-button">
-            <a href="volunteering.html">Read More</a>
-          </div>
-        
+      <div class="read-more-button">
+        <a href="volunteering.html">Read More</a>
+      </div>
     </div>
-
-
-    <div class="container">
-      <h1 class="header-name">Aspirations</h1>
-      <p style="text-align: justify">
-       My aspirations allign with my interests. I may update this session later. </p>
-    
-    </div>
-
 
     <footer class="site-footer">
       <div class="container">
-        <small> <b>Last Updated:</b> Apr, 2024 </small>
+        <small> <b>Last Updated:</b> Dec 2026 </small>
         <small class="block">
-          © Emerald Henry. cloned from
+          © Emerald Henry. Template adapted from
           <a href="https://stevenkolawole.github.io/" target="_blank"
             ><span style="color: rgb(10, 93, 128)">Steven Kolawole's page</span></a
-          >· &lt;/&gt; Powered by
+          > · Powered by
           <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and
           <a href="https://github.com/heiswayi/thinkspace" target="_blank"
             >Thinkspace</a

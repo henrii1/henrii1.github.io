@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Emerald Henry's Projects</title>
+    <title>Projects | Emerald Henry</title>
     <link rel="stylesheet" type="text/css" href="css/style.css" />
     <link rel="preconnect" href="https://fonts.gstatic.com" />
     <link
@@ -29,9 +29,9 @@
             <li><a href="index.html">About</a></li>
             <li><a href="news.html">News</a></li>
             <li><a href="projects.html">Projects</a></li>
-            <li><a href="volunteering.html">Volunteering</a></li>
-            <li><a href="resume.pdf">CV</a></li>
             <li><a href="publications.html">Publications</a></li>
+            <li><a href="resume.pdf">CV</a></li>
+            <li><a href="volunteering.html">Volunteering</a></li>
           </ul>
         </div>
       </nav>
@@ -40,117 +40,69 @@
 
     <div class="page container">
       <h1 class="header-name">Projects</h1>
+
+      <h2 class="section-name">Graph and relational ML</h2>
       <ul class="list">
         <li>
-          <a href="https://branhamsermons.ai" target="_blank">
-            <papertitle style="color: #000000">Branham Model API — Hybrid Agentic Retrieval</papertitle></a>
-            <p style="text-align: justify">Independent project. A production hybrid retrieval system combining BM25 and dense vector search
-              (FAISS) over 207,000 paragraph-aware chunks from 1,203 sermons, with Reciprocal Rank Fusion, conditional Qwen3 neural reranking,
-              vLLM-served embeddings, LiteLLM-proxied text generation, and SSE streaming. Full-stack delivery: Next.js frontend on Cloudflare,
-              LLM API on Cloud Run.</p>
-            <p style="text-align: justify">Deployed at <a href="https://branhamsermons.ai" target="_blank">branhamsermons.ai</a> with zero
-              marketing. Organic adoption has reached 12,960 requests across 59 countries in 30 days.</p>
-        </li>
-        <li>
-          <papertitle style="color: #000000">Traia — Multi-Agent Autonomous Trading (Dcentralab)</papertitle>
-            <p style="text-align: justify">Primary architect of the template-generation engine that compiles user-defined natural-language
-              trading strategies into deployable A2A (agent-to-agent) pipelines on Google's A2A protocol. Built the Modifier and Drafter
-              services into production-ready components, designed the execution engine that runs on live capital, and auto-provisions MCP
-              servers and utility agents. Manual agent deployment time dropped from ~40 hours to under 8 hours per configuration (~80%
-              reduction).</p>
-            <p style="text-align: justify">Published and maintained the traia-iatp Inter-Agent Transfer Protocol across 111 versioned
-              releases, plus traia-tools; established CI/CD, release notes, and documentation for both.</p>
-        </li>
-        <li>
-          <papertitle style="color: #000000">Web3Index — Production AI Search &amp; Chat (Dcentralab)</papertitle>
-            <p style="text-align: justify">Primary AI engineer on a feature that had stalled without a production path. Architected the full AI
-              search and chat system over a 64,000-entry Web3/crypto project database: semantic search, project-similarity discovery by
-              user-chosen metrics, multi-turn conversation, persistent chat history, and the production endpoints powering all of it. Mentored
-              two junior engineers and led code reviews across the team.</p>
+          <papertitle style="color: #000000">Temporal Graph Embedding Survey (IMT Atlantique)</papertitle>
+          <p style="text-align: justify">Taxonomy and classification of 19 temporal graph embedding methods (JODIE, TGN, DyGFormer, CoPE and others) by time model, learning paradigm and inductive ability, with Prof. C&eacute;cile Bothorel. I proposed the coupled vs. decoupled taxonomy after testing 7 alternative groupings. Target venue: ASONAM 2027.</p>
         </li>
         <li>
           <a href="https://github.com/henrii1/Extended-Mircograd-Framework/tree/main/GNNs" target="_blank">
-            <papertitle style="color: #000000">GNN Research — under guidance of Prof. Pietro Liò (Cambridge)</papertitle></a>
-            <p style="text-align: justify">Independent research programme covering Node2Vec, GCN, GraphSAGE, GAT, TransE, HGT, RGCN, Correct &amp;
-              Smooth, and generative graph models (GraphRNN, GCPN). Applied to MAG, OGB, and FB15k benchmarks spanning node classification,
-              graph classification, link prediction, knowledge-graph traversal, and graph generation. This work is the foundation for my
-              focus on GNNs over relational databases.</p>
+            <papertitle style="color: #000000">GNN Research, guided by Prof. Pietro Li&ograve; (Cambridge)</papertitle></a>
+          <p style="text-align: justify">Independent research (Apr &ndash; Jul 2024) implementing Node2Vec, GCN, GraphSAGE, GAT and TransE in PyTorch Geometric, and reproducing heterogeneous-graph methods (R-GCN, HGT, Correct &amp; Smooth) and generative graph models (GraphRNN, GCPN) on OGB MAG and FB15k: node classification, graph classification, link prediction, knowledge-graph completion and graph generation. This work is the foundation for my focus on learning over relational databases.</p>
         </li>
+        <li>
+          <a href="https://github.com/henrii1/wind-turbine-power-curve-modelling" target="_blank">
+            <papertitle style="color: #000000">Tabular ML: Wind-Turbine Power Curve and Fault Detection</papertitle></a>
+          <p style="text-align: justify">Quantile filtering of SCADA data to remove outlier and faulty readings, neural-network power curve models, and fault detection with the Kolmogorov&ndash;Smirnov test. Code: <a href="https://github.com/henrii1/wind-turbine-power-curve-modelling/blob/main/QF_methods.py" target="_blank">quantile filtering</a> and <a href="https://github.com/henrii1/WTPCM-using-multivariate-DM-and-K-S-test" target="_blank">Energy Reports paper code</a>.</p>
+        </li>
+      </ul>
+
+      <h2 class="section-name">Training and performance</h2>
+      <ul class="list">
         <li>
           <a href="https://github.com/henrii1/Extended-Mircograd-Framework/tree/main/LLMs" target="_blank">
-            <papertitle style="color: #000000">LLMs from Scratch — GPT-2 and LLaMA2 variants in PyTorch, C, and CUDA</papertitle></a>
-            <p style="text-align: justify">Built GPT-2 and LLaMA2-variant models from scratch up to 124M parameters. Optimised training with
-              flash attention, mixed precision (TF32/BF16), PyTorch compile, and Distributed Data Parallel across an 8-GPU box — achieving 10x
-              speedup and 40% GPU memory reduction vs. the unoptimised baseline. Also replicated core LLM components in pure C and CUDA to
-              deepen systems-level understanding. Fine-tuning with SFT, DPO, and LoRA yielded up to 25% BLEU improvement.</p>
+            <papertitle style="color: #000000">LLMs from Scratch: PyTorch, C and CUDA</papertitle></a>
+          <p style="text-align: justify">GPT-2 and LLaMA-2-style models up to 124M parameters; flash attention, TF32/BF16, torch.compile and DDP on 8 GPUs gave a 10x speedup and 40% lower GPU memory. GPT training in C/CUDA. Post-training with SFT, DPO and LoRA: up to 25% BLEU improvement.</p>
         </li>
-        <li>
-          <a href="https://github.com/henrii1/Full_Agent_build" target="_blank">
-            <papertitle style="color: #000000">Comprehensive AI Agents (LangChain, CrewAI, LlamaIndex)</papertitle></a>
-            <p style="text-align: justify">Robust AI agent integrating RAG pipelines, web scraping, and browsing with dynamic tool routing via
-              LangChain. Master agent orchestrating sub-agents through CrewAI for complex reasoning tasks. Custom LlamaIndex RAG application
-              for targeted retrieval — partial-text summarisation, full-document summarisation, and structured fact extraction. Chainlit /
-              Streamlit frontends; HTML/CSS site for backend selection.</p>
-        </li>
-        <li>
-          <a href="https://github.com/henrii1/RAG_Langchain" target="_blank">
-            <papertitle style="color: #000000">Therapy RAG tool</papertitle></a>
-            <p style="text-align: justify">POC RAG solution for a mental-health startup using LangChain and Streamlit, allowing therapists to
-              chat with their therapy-session recordings.</p>
-        </li>
-        <li>
-          <a href="https://github.com/henrii1/ML-FastAPI-Microservice">
-            <papertitle style="color: #000000">FastAPI-ML microservice</papertitle></a>
-            <p style="text-align: justify">This project is ongoing: It involves the containerization of a Machine
-            Learning API and deployment using Amazon Elastic Container Repository (ECR) and Amazon Elastic Container
-            Service (ECS) respectively</p>
-        </li>
-        <li>
-          <a href="https://github.com/henrii1/NLP_Text_summarization_huggingface">
-            <papertitle style="color: #000000">Text Generation and Summarization App (NLP)</papertitle></a>
-            <p style="text-align: justify">This project includes a user-friendly Text Summarization App, 
-              a versatile Command Line Tool, and a Text Generation API. With continuous integration on 
-              Hugging Face Spaces</p>
-        </li>
-        <li>
-          <a href="https://github.com/henrii1/ViT_Classification_App">
-            <papertitle style="color: #000000">Food Classification App (Computer Vision)</papertitle></a>
-            <p style="text-align: justify">Developed a Vision Transformer model application for classifying food types. 
-              It utilizes the Gradio Web Interface. Interactive app is available on hugging face</p>
-        </li>
-        <li>
-          <a href="https://github.com/henrii1/RoBERTa_App">
-            <papertitle style="color: #000000">Sentiment Analysis App (NLP)</papertitle>
-        </a>
-        <p style="text-align: justify">Scripted an application for sentiment analysis based on the RoBERTa model
-          and using the Flask framework as API </p>
-        </li>
-        <li>
-          <a href="https://github.com/henrii1/SQL_Database_App_FastAPI_Docker">
-            <papertitle style="color: #000000">SQL, FastAPI Integration App</papertitle>
-        </a>
-        <p style="text-align: justify">Developed an application for collecting data and storing within a database
-          using the FastAPI framework as API</p>
-        </li>
-        <li>
-          <a href="https://github.com/henrii1/Tutorials__MLOps_ML_Data_Science">
-            <papertitle style="color: #000000">ML, MLOps and Data Science Tutorial</papertitle>
-        </a>
-        <p style="text-align: justify">Created a repository containing training notebooks and 
-          scripts for ML, MLOps and Data Science</p>
-        </li>
-        <li>
-          <a href="https://github.com/henrii1/wind-turbine-power-curve-modelling/blob/main/QF_methods.py">
-            <papertitle style="color: #000000">Quantile Filtering Algorithm</papertitle>
-        </a>
-        <p style="text-align: justify">Scripted a wind turbine SCADA data filtration algorithm for cleaning
-          out outlier or faulty wind turbine data.</p>
-        </li>
-        
       </ul>
+
+      <h2 class="section-name">Production AI systems</h2>
+      <ul class="list">
+        <li>
+          <papertitle style="color: #000000">Web3Index: Production AI Search and Chat (Dcentralab)</papertitle>
+          <p style="text-align: justify">Primary AI engineer on a feature that had stalled without a production path. Architected the full AI search and chat system over a 50,000+ project Web3/crypto database: semantic search, project-similarity discovery by user-chosen metrics, multi-turn conversation, persistent chat history, and the production endpoints behind them. Mentored two junior engineers and led code reviews across the team.</p>
+        </li>
+        <li>
+          <papertitle style="color: #000000">Traia: Strategy-to-Multi-Agent Template Engine (Dcentralab)</papertitle>
+          <p style="text-align: justify">Primary architect of the template-generation engine that compiles natural-language trading strategies into deployable agent-to-agent (A2A) pipelines, auto-provisioning MCP servers and utility agents. Built the Modifier and Drafter services into production-ready components and designed the execution engine that runs on live capital. Manual agent setup dropped from ~40 hours to under 8 hours per configuration (~80%).</p>
+          <p style="text-align: justify">Published and maintained the traia-iatp Inter-Agent Transfer Protocol across 111 versioned releases, plus traia-tools, with CI/CD, release notes and documentation.</p>
+        </li>
+        <li>
+          <a href="https://branhamsermons.ai" target="_blank">
+            <papertitle style="color: #000000">Branham Model API: Hybrid Retrieval</papertitle></a>
+          <p style="text-align: justify">Independent project. A production hybrid retrieval system combining BM25 and dense vector search (FAISS) over 207,000 paragraph-aware chunks from 1,203 sermons, with Reciprocal Rank Fusion, conditional Qwen3 neural reranking, vLLM-served embeddings, LiteLLM-proxied generation and SSE streaming. Next.js frontend on Cloudflare, API on Cloud Run.</p>
+          <p style="text-align: justify">Deployed at <a href="https://branhamsermons.ai" target="_blank">branhamsermons.ai</a> with zero marketing: 12,960 requests from 59 countries in its first 30 days.</p>
+        </li>
+      </ul>
+
+      <details class="collapse">
+        <summary>Earlier apps</summary>
+        <ul class="list">
+          <li><a href="https://github.com/henrii1/Full_Agent_build" target="_blank">Comprehensive AI Agents</a>: RAG, web browsing and tool routing with LangChain, CrewAI and LlamaIndex.</li>
+          <li><a href="https://github.com/henrii1/RAG_Langchain" target="_blank">Therapy RAG tool</a>: proof-of-concept that lets therapists chat with their session recordings (LangChain, Streamlit).</li>
+          <li><a href="https://github.com/henrii1/ML-FastAPI-Microservice" target="_blank">FastAPI-ML microservice</a>: containerized ML API deployed on Amazon ECR and ECS.</li>
+          <li><a href="https://github.com/henrii1/NLP_Text_summarization_huggingface" target="_blank">Text summarization app</a>: BART summarization app, CLI and API with CI on Hugging Face Spaces.</li>
+          <li><a href="https://github.com/henrii1/ViT_Classification_App" target="_blank">Food classification app</a>: Vision Transformer classifier with a Gradio interface.</li>
+          <li><a href="https://github.com/henrii1/RoBERTa_App" target="_blank">Sentiment analysis app</a>: RoBERTa model served through a Flask API.</li>
+          <li><a href="https://github.com/henrii1/SQL_Database_App_FastAPI_Docker" target="_blank">SQL + FastAPI app</a>: data collection into a SQL database through FastAPI, in Docker.</li>
+          <li><a href="https://github.com/henrii1/Tutorials__MLOps_ML_Data_Science" target="_blank">ML / MLOps tutorials</a>: training notebooks and scripts for ML, MLOps and data science.</li>
+        </ul>
+      </details>
     </div>
     <div class="read-more-button">
-      <a href="http://github.com/henrii1">More on Github</a>
+      <a href="https://github.com/henrii1">More on Github</a>
     </div>
 
     </body>

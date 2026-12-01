@@ -261,3 +261,18 @@ a {
 .site-footer .block {
   display: block;
 }
+
+.section-name {
+  font-size: 1.15em;
+  font-weight: 700;
+  margin: 1.5em 0 0.25em 0;
+}
+
+details.collapse {
+  margin-top: 1.5em;
+}
+
+details.collapse summary {
+  cursor: pointer;
+  font-weight: 700;
+}
